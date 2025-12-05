@@ -1,0 +1,11 @@
+buat folder "public" itu html dan game.js nya masukin situ
+
+abis itu kalo belum punya node js install dulu biar waktu install socket jalan jadi biar kebaca sama cmd nya
+lalu cd file project ini tempat kamu nyimpan misal D:\Users\LKS\Documents\Project Web\snake-multiplayer ENTER
+lalu kalo mau pindah disk itu punyaku kan D jadi ketik aja D: atau cd /d enter
+
+ctrl + c, ketik npm install express socket.io, ketik node index.js
+
+
+
+selamat nyoba, btw masih pemula aku dan ini msih demo
